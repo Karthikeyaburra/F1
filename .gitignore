@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+fastf1_cache/
+.agents/
+.gemini/
